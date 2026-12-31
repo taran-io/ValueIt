@@ -6,7 +6,7 @@ st.set_page_config(page_title="Model Check and Valuation", layout="wide")
 st.title("Model check, valuation and Monte Carlo")
 up = st.file_uploader("Upload a financial model (.xlsx)", type="xlsx")
 if not up:
-    st.info("Supports an FCF-style DCF sheet, or a 3-statement sheet laid out like the TVS model.")
+    st.info("Supports an FCF-style DCF sheet.")
     st.stop()
 try:
     with tempfile.NamedTemporaryFile(suffix=".xlsx") as t:
